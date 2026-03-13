@@ -1,0 +1,18 @@
+# Python Sanal Ortamları
+.venv/
+.venv-1/
+venv/
+ENV/
+
+# Python Cache Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE Dosyaları
+.vscode/
+.idea/
+.DS_Store
+
+# Büyük Veri Dosyaları (Opsiyonel: JSON dosyaların çok büyükse bunları da ignore edebilirsin)
+# *.json
